@@ -2,7 +2,7 @@
 # coding: utf-8
 """
 DSC5003 Pet Care Management System
-Member 4 - Medical Records (诊疗记录管理)
+Member 4 - Medical Records 
 
 Functions covered:
     1. Medical_Record table            -> already created by database/create_clinic_tables.py
